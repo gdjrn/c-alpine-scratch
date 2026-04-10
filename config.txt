@@ -1,0 +1,3 @@
+MODO=PRODUCCION
+VERSION=2.0
+MENSAJE=Hola desde la configuracion externa
